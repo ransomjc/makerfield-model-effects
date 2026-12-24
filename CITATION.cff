@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Code and data: Model effects and the limits of LLM-simulated respondents in market research"
+type: dataset
+repository-code: "https://github.com/ransomjc/makerfield-model-effects"
+authors: &authors
+  - family-names: Ransom
+    given-names: James
+    affiliation: "Salford Business School, University of Salford"
+    orcid: "https://orcid.org/0000-0002-3377-5414"
+  - family-names: Whittle
+    given-names: Richard
+    affiliation: "Salford Business School, University of Salford"
+    orcid: "https://orcid.org/0000-0002-1866-0053"
+preferred-citation:
+  type: article
+  title: "Model effects and the limits of LLM-simulated respondents in market research"
+  authors: *authors
+  journal: "International Journal of Market Research"
+  status: in-press

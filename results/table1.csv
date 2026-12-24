@@ -1,0 +1,7 @@
+model,votes,labour_pct,reform_uk_pct,restore_britain_pct,green_pct
+GPT-5.4-mini,42265,60.71,38.51,0.00,0.64
+Claude Sonnet 4.6,423,48.23,41.61,0.00,9.46
+DeepSeek-v4-flash,42265,22.28,69.24,0.08,7.88
+Grok-4.3,42265,3.50,75.92,0.02,20.46
+Claude Haiku 4.5,423,6.38,77.30,0.00,14.42
+Gemini-3.1-flash-lite,42265,2.84,80.50,0.14,16.46

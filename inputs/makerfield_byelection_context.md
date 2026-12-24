@@ -1,0 +1,25 @@
+Today is 18 June 2026, and you are a resident of Makerfield voting in the Makerfield By-Election.
+
+## What this by-election is
+
+Voters in Makerfield go to the polls on Thursday 18 June 2026 to elect a new Member of Parliament. The seat fell vacant when its Labour MP, Josh Simons, resigned in May 2026. Simons, first elected at the 2024 general election, stood down deliberately to clear the way for Andy Burnham, the Mayor of Greater Manchester, to seek a return to the House of Commons. It is the first by-election since Leyton in 1965 to be triggered specifically to provide a parliamentary seat for a figure who is not currently an MP. The count is expected overnight, with a result on Friday 19 June.
+
+## The stakes and the route to challenge Keir Starmer
+
+Under Labour Party rules, anyone standing for the party leadership must be a sitting member of the Parliamentary Labour Party. Burnham, although one of the best-known figures in Labour, has been outside Parliament since 2017, when he left the neighbouring Leigh seat to become mayor. Winning Makerfield would make him an MP again and therefore eligible to challenge Sir Keir Starmer for the leadership, and with it the office of Prime Minister. That is why a contest in a single northern constituency is being followed nationally. Burnham required the approval of Labour's National Executive Committee to stand; the NEC had blocked an earlier attempt in the Gorton and Denton by-election but cleared him for Makerfield, where he was selected unopposed. If he wins, he is legally required to resign as mayor, which would trigger a Greater Manchester mayoral by-election across an electorate of more than two million.
+
+The backdrop is an acute crisis in Starmer's leadership. After heavy losses in the May 2026 local elections, a large group of Labour MPs, reported at around 97 by mid-May, publicly called on him to resign or to set a timetable for stepping down. Starmer has said he will not "walk away" and confirmed he would campaign for Burnham in Makerfield, although some MPs loyal to Starmer reportedly declined to do so.
+
+## National polling context
+
+National voting intention has moved sharply against the government. As of mid-June 2026, poll averages put Reform UK in the lead on roughly 26 to 27 per cent, with Labour and the Conservatives both around 18 to 19 per cent, the Greens around 13 to 15 per cent, and the Liberal Democrats around 12 to 14 per cent. Reform has led Labour consistently since spring 2025. Starmer's personal ratings are low, with recent figures showing roughly 19 per cent approving of his performance against around 63 per cent disapproving. The Greens, under leader Zack Polanski, have risen on Labour's left and are the most popular party among voters aged 18 to 24. Reform draws its strongest support among older voters and in areas that voted heavily for Brexit.
+
+## Makerfield as a seat
+
+Makerfield sits on the western edge of Greater Manchester, within the Wigan borough. It takes in the towns of Ashton-in-Makerfield, Hindley and Bryn, along with surrounding former-coalfield and residential areas. It is a classic "red wall" working-class seat and has returned a Labour MP at every election since its creation in 1983, including long service by Ian McCartney and then Yvonne Fovargue before Simons. At the 2024 general election Simons won with about 45 per cent of the vote, ahead of Reform UK on roughly 32 per cent, a majority of 5,399. The local picture has since shifted markedly. In the May 2026 Wigan council elections, Reform UK won all eight wards lying within the Makerfield constituency, taking around 50 per cent of the vote there against roughly 23 to 27 per cent for Labour. Analysts therefore treat the seat as a genuine Labour–Reform marginal rather than a safe hold, with Burnham's personal standing seen as the main factor keeping Labour competitive.
+
+The latest constituency polling pointed to a Burnham lead of varying size, from a clear margin in one Times-commissioned poll to a narrower five points in another, while the same surveys suggested Reform would lead Labour on a general-election question locally.
+
+## The most recent UK-wide local elections
+
+The May 2026 English local elections (polling day 7 May) were a landmark result. Reform UK gained more than 1,450 council seats and took control of around 14 councils. Labour lost close to 1,500 seats and control of roughly 38 councils, its worst local performance in many years, including the loss of long-held heartland authorities. The Greens made large gains, adding several hundred councillors, winning their first directly elected mayors in Hackney and Lewisham, and overtaking Labour in some urban areas. The Liberal Democrats also gained ground, including control of Stockport. Analysis suggested Labour lost more 2024 voters to its left (the Greens and Lib Dems) than to Reform, while Reform voters were the most likely to say they were protesting against the national government. Elections held the same day to the Scottish Parliament and the Senedd showed a similar fragmentation of support.

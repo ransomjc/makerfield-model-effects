@@ -1,0 +1,9 @@
+# Secrets
+.env
+
+# New simulation output
+runs/
+
+__pycache__/
+*.pyc
+.DS_Store
