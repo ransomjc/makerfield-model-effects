@@ -6,7 +6,7 @@ repository-code: "https://github.com/ransomjc/makerfield-model-effects"
 authors: &authors
   - family-names: Ransom
     given-names: James
-    affiliation: "Salford Business School, University of Salford"
+    affiliation: "Social Innovation Institute, University of Salford"
     orcid: "https://orcid.org/0000-0002-3377-5414"
   - family-names: Whittle
     given-names: Richard

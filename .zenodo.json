@@ -1,11 +1,11 @@
 {
   "title": "Code and data: Model effects and the limits of LLM-simulated respondents in market research",
   "upload_type": "dataset",
-  "description": "<p>Code and data for: Ransom J and Whittle R. Model effects and the limits of LLM-simulated respondents in market research. <em>International Journal of Market Research</em>, forthcoming.</p><p>Six large language models were asked to vote as the same synthetic electorate in the Makerfield by-election of 18 June 2026. This record contains the model inputs, the synthetic voters, the individual votes, the results, and the code to run the simulation and reproduce the paper's figures.</p><p>Data, inputs and results are licensed under CC BY 4.0, except third-party source statistics, which keep their original terms (see LICENSE-DATA.md). Code is licensed under the MIT License (see LICENSE).</p>",
+  "description": "<p>Code and data for: Ransom J and Whittle R. Model effects and the limits of LLM-simulated respondents in market research. <em>International Journal of Market Research</em>, forthcoming.</p><p>We asked six large language models to vote as the same synthetic electorate in the Makerfield by-election of 18 June 2026. This record contains the model inputs, the synthetic voters, the individual votes, the results, and the code to run the simulation and reproduce the paper's figures.</p><p>Data, inputs and results are licensed under CC BY 4.0, except third-party source statistics, which keep their original terms (see LICENSE-DATA.md). Code is licensed under the MIT License (see LICENSE).</p>",
   "creators": [
     {
       "name": "Ransom, James",
-      "affiliation": "Salford Business School, University of Salford",
+      "affiliation": "Social Innovation Institute, University of Salford",
       "orcid": "0000-0002-3377-5414"
     },
     {
