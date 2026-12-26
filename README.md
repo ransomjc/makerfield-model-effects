@@ -77,8 +77,8 @@ resumes where it stopped. The defaults (temperature 1.0, reasoning effort `minim
   They are left in the data as recorded.
 - **Cost and token use** were not logged per vote in the published runs. `simulate.py` now
   records them.
-- **Grok-4.3 explanations.** The paper reports that a majority of the 89 explanations for a Reform UK
-  vote cited the local election results. All 89 are in
+- **Grok-4.3 explanations.** The paper reports that more than 80 of the 89 explanations for a
+  Reform UK vote cited the local election results. All 89 are in
   `results/grok_reform_explanations.csv`.
 
 ## Licence and citation
