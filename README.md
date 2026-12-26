@@ -86,3 +86,6 @@ resumes where it stopped. The defaults (temperature 1.0, reasoning effort `minim
 Code is under the [MIT License](LICENSE). Data, inputs and results are under
 [CC BY 4.0](LICENSE-DATA.md), except third-party source statistics, which keep their
 original terms. Please cite the paper; see `CITATION.cff`.
+
+The version used for the paper (v1.0.0) is archived on Zenodo:
+[10.5281/zenodo.25660598](https://doi.org/10.5281/zenodo.25660598).

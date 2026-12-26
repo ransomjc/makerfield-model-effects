@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper."
 title: "Code and data: Model effects and the limits of LLM-simulated respondents in market research"
 type: dataset
+doi: 10.5281/zenodo.25660598
 repository-code: "https://github.com/ransomjc/makerfield-model-effects"
 authors: &authors
   - family-names: Ransom
